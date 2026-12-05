@@ -38,7 +38,7 @@ and Saturday's fixtures count, and the DATE CHECK says so.
 - Prices were checked again from market reporting for this
   edition and were not taken from any earlier edition. Gold
   had come out differently in earlier editions' notes for
-  the same Friday close, which is why the figure was rechecked
+  the same Friday close, so the figure was checked again
   against the Friday digest that also carried the index closes.
 
 ## Left out

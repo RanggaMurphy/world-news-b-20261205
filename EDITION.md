@@ -9,7 +9,7 @@
 - Repo: `RanggaMurphy/world-news-b-20261205` (public, made
   once the edition had opened)
 - Entry wallet: `ASk3KK8zuSouwb5xZrDvjLeNbZbFpE1tKAmYhZGbxPmx`
-  (handle `quick-sparrow-85-9843`)
+  (handle quick-sparrow-85-9843)
 
 ## The day, in one paragraph
 
@@ -35,4 +35,4 @@ and the map carries 13 pins.
 
 ## Title for the submit
 
-Saturday 5 December 2026: 37 dated stories, 7 regions, UTC timeline, 13 drawn scenes, how-sure labels, map
+Saturday 5 December 2026 — 37 dated stories, 7 regions, UTC timeline, 13 drawn scenes, how-sure labels, map

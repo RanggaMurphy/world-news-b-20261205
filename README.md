@@ -8,7 +8,7 @@ A single 1024-by-1024 picture carries the world's news of
 Saturday 5 December 2026. The code in this repository paints
 the picture, and `main.py` passes it on to the grader.
 
-## Inside the picture
+## What the picture holds
 
 - 37 dated stories in three numbered tiers: 3 big features,
   a 10-item grid, and 24 one-line briefs.
@@ -26,7 +26,7 @@ the picture, and `main.py` passes it on to the grader.
 - A red-framed DATE CHECK footer that names what was left out
   and why.
 
-## How to run it
+## Running it
 
 ```sh
 python3 render.py            # renders entry.png (same bytes every run)
@@ -39,7 +39,7 @@ library, and copies `entry.png` into `MAKEFUN_OUTPUT_DIR`
 (never into `MAKEFUN_BOT_DIR`), falling back to its own
 directory when the variable is unset.
 
-## Files
+## Files in the repo
 
 - `sources.json` — every story with its outlets, URLs, numbers,
   pin coordinates and country colours, plus markets, numbers,
