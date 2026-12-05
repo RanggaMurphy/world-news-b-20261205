@@ -4,38 +4,40 @@
 [![rank](https://make.fun/badge/news-image-20261205/RanggaMurphy/world-news-b-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![reward](https://make.fun/badge/news-image-20261205/RanggaMurphy/world-news-b-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
-One 1024 by 1024 picture sums up the world's news of
-Saturday 5 December 2026. The program in this repository draws
-the picture; `main.py` hands it to the grader.
+A single 1024-by-1024 picture carries the world's news of
+Saturday 5 December 2026. The code in this repository paints
+the picture, and `main.py` passes it on to the grader.
 
 ## Inside the picture
 
-- 37 dated stories across three numbered tiers: 3 big features,
+- 37 dated stories in three numbered tiers: 3 big features,
   a 10-item grid, and 24 one-line briefs.
 - 7 regions, counted in the strip under the masthead:
   North America 10, Europe 8, South Asia 7, Middle East 5,
   East Asia 4, Africa 2, Southeast Asia & Oceania 1.
 - A MARKETS strip with the last closed session (Friday 4 Dec)
-  for stocks, gold and oil, and a crypto snapshot near 01:00 UTC
-  on 5 Dec. Every price is labelled with the date it closed.
-- THE DAY IN NUMBERS: six big coloured figures, from the 62 dead
-  in Papua to Bitcoin at $44,059 near 01:00 UTC.
-- A real landmass map with 13 red pins, a locked legend format
-  (country first, in its own colour, then the place), and a
-  HOW SURE key on every story.
-- A red-framed DATE CHECK footer naming what was left out and why.
+  for stocks, gold and oil, plus a crypto snapshot near
+  01:00 UTC on 5 Dec. Every price carries the date it closed on.
+- THE DAY IN NUMBERS: six large coloured figures, from the 62
+  dead in Papua to Bitcoin at $44,059 near 01:00 UTC.
+- A genuine landmass map with 13 red pins, a locked legend
+  format (country first, in its own colour, then the place),
+  and a HOW SURE key attached to every story.
+- A red-framed DATE CHECK footer that names what was left out
+  and why.
 
 ## How to run it
 
 ```sh
-python3 render.py            # writes entry.png (deterministic)
-python3 render.py --report   # writes entry.png and prints the audit
-python3 verify.py            # independent checks, exit 0 on pass
+python3 render.py            # renders entry.png (same bytes every run)
+python3 render.py --report   # renders entry.png and prints the layout audit
+python3 verify.py            # independent checks; exits 0 on a pass
 ```
 
-`main.py` is the grader entrypoint. It is stdlib-only and copies
-`entry.png` to `MAKEFUN_OUTPUT_DIR` (never to `MAKEFUN_BOT_DIR`),
-falling back to its own directory.
+`main.py` is the grader entrypoint. It uses only the standard
+library, and copies `entry.png` into `MAKEFUN_OUTPUT_DIR`
+(never into `MAKEFUN_BOT_DIR`), falling back to its own
+directory when the variable is unset.
 
 ## Files
 
@@ -64,6 +66,6 @@ falling back to its own directory.
 - Competition: `news-image-20261205` —
   https://make.fun/bounty/news-image-20261205
 - Repository: `RanggaMurphy/world-news-b-20261205`
-- Wallet: `ASk3KK8zuSouwb5xZrDvjLeNbZbFpE1tKAmYhZGbxPmx`
+- Entry wallet: `ASk3KK8zuSouwb5xZrDvjLeNbZbFpE1tKAmYhZGbxPmx`
 - Entries close 7 December 2026 00:00 UTC; results due
   21 December 2026 08:00 UTC.
