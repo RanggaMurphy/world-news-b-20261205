@@ -36,3 +36,13 @@ and the map carries 13 pins.
 ## Title for the submit
 
 Saturday 5 December 2026 — 37 dated stories, 7 regions, UTC timeline, 13 drawn scenes, how-sure labels, map
+
+## Revision after the image review
+
+Rangga reviewed the page before submit and asked for two visual fixes,
+applied in commit bdb40837 on top of 6e046068: the DATE CHECK footer
+no longer clips (two LEFT OUT lines instead of three — the Jamaica
+semi-final and the 1 Dec Papua rallies share one line, both still
+named), and the grid headlines now sit a clear 9–10 px after their
+red numbers, including 10–13. Nothing else changed: still 37 stories,
+7 regions, 3 features, 10 grid items, 24 briefs.

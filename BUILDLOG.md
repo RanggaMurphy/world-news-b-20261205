@@ -105,3 +105,45 @@ figure, outlet, URL, pin and colour identical; only the
 summaries and the prose changed. The image was rendered
 again from the rewritten data and checked twice for byte
 identity.
+
+## Revision — 5 December 2026, after the image review
+
+Rangga reviewed the rendered page before submit and found two visual
+defects, so the entry was revised instead of submitted as-is.
+
+1. DATE CHECK footer clipped at the bottom. The third LEFT OUT line
+ran past the red frame and its lower glyphs were cut by the canvas
+edge (the lowest footer ink reached y=1023, below the frame's bottom
+border at y=1016). Fix: the two shortest exclusions — the Jamaica
+semi-final (Tue 1 Dec) and the 1 Dec Papua anniversary rallies —
+were merged into a single LEFT OUT line naming both stories and
+keeping both reasons ("only Friday's reaction and the 4 Dec toll
+update count"). The footer now holds two lines, both fully inside
+the red frame with the bottom border visible. `verify.py` was
+updated to expect 2 exclusions instead of 3; no story, figure or
+outlet changed.
+
+2. Grid numbers 10–13 touching their headlines. The headline column
+started at a fixed x+20 for every card, so a two-digit red number
+(about 18 px wide at 14 pt serif) left only a 2–3 px gap and the
+headlines read "10Immigration", "11Jamaica", "12Grenade", "13Tesla".
+Fix: `paint_grid` now measures each number's real width and starts
+the headline after the number plus an 8 px gap, with the wrap width
+computed from the same offset; the audit check was updated to the
+same dynamic width. Measured gaps after the fix: 9–10 px for every
+grid item, including 10–13.
+
+Also in this revision: `main.py` now sets mode 0644 on the copied
+entry.png (grader contract). The page was rendered twice with
+byte-identical output (sha256
+77a4fad7c06edd93ae594507addda75ce640bf4cf41d68cc7ee784e824df5942),
+passed the grader contract test (read-only MAKEFUN_BOT_DIR plus
+MAKEFUN_OUTPUT_DIR, cwd=/, exit 0, matching sha, mode 0644; clean
+venv without Pillow, exit 0), stayed readable at 300 px, and
+`verify.py` passed. Kit check on the revised worktree: reproduces
+99.6% (2576 authored / 2586 counted; 0 copied, 0 pasted, 9 read,
+1 absent), thinking_in_window pass, thinking_revised pass;
+thinking_priced fails on the test bundle only because no usage rows
+are attached yet (the coordinator attaches them for the final
+bundle). Committed on top of 6e046068 as bdb4083781a4aea3c81087fed5cd396036884988
+and pushed via the Git Database API with all blob SHAs verified.
