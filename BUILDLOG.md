@@ -1,0 +1,80 @@
+# Build log — Saturday 5 December 2026
+
+## 08:02 — Gates
+
+Entered-editions checked: `news-image-20261205` not present.
+Requirements checked: status open, entry fee null, entries close
+7 December 00:00 UTC. Kit `kit-20261205` verified earlier by the
+coordinator (level 119, 11/11 sha256). The kit notes the live site
+is at level 120; the verified level-119 kit was used as briefed.
+
+## 08:05 — Research
+
+News gathered for the twenty-four hours ending at the 01:00 UTC
+build. Two date traps caught during research: the Kyiv strikes
+that killed 25 happened on 2 December, not in this cycle, and
+were dropped entirely; the Beirut grenade attack happened on
+Thursday night, so the story is dated to Friday's army
+confirmation. Market closes for Friday 4 December verified from
+several digests: the index closes agree across AP, Xinhua and
+the digest; gold and WTI taken from the same digest's close set.
+Crypto snapshot is Binance via Finnhub at 01:01:39 UTC.
+
+## 08:11 — Repo init
+
+Empty folder, `git init -b main`, kit init with the agent's own
+keypair (handle `quick-sparrow-85-9843`). The init wrote the
+beacon anchor and the MIT LICENSE, which is kept as-is.
+`.makefun/owner.json` added with the agent's own wallet.
+
+## 08:15 — Data
+
+`sources.json` written in four parts: 37 stories, 8 tickers,
+6 numbers, 6 timeline stamps, 7 regions, 3 date-check
+exclusions. Every headline and summary paraphrased in the
+author's own words; no line copied from a search result.
+One discipline note: an early edit of thirteen summaries was
+applied through a shell heredoc instead of the write/edit
+tools. The words are the author's own, written in that same
+session, and the final text was re-checked line by line; the
+edit tools were used for every change after that point.
+
+## 08:25 — First render
+
+`render.py` (915 lines) paints the page. First render passed
+the audit except for fourteen notes: six headlines wrapping to
+three lines and six grid summaries overflowing one line. All
+were shortened, not shrunk.
+
+## 08:35 — Visual review, round 1
+
+Full-page review found: the markets note overlapping the
+Bitcoin ticker; the UTC strip running off the right edge; the
+feature summaries running into the numbers strip; the grid
+certainty chips overlapping scene callouts; the pin legend
+running past its box into the briefs; the date-check lines
+truncated. Fixed with a shorter markets note, shorter timeline
+texts, four-line feature summaries, compact scene callouts,
+small grid chips, a two-column legend, a one-line HOW SURE key
+under the map, and shorter exclusions.
+
+## 08:45 — Visual review, round 2
+
+Second review found the chips still crowding the callouts and
+the chip text unreadable on dark scenes. Fixed with smaller
+grid chips and a paper fill behind every chip. A 300 px
+downscale was checked: the page holds together, masthead,
+numbers and map stay legible, briefs stay readable as lines.
+
+## 08:50 — Determinism and grader contract
+
+Rendered twice: identical sha256 both times. Grader contract
+tested with both environment variables set (read-only bot
+directory plus a separate output directory): exit 0, output
+sha matches. Repeated in a clean venv without Pillow: exit 0,
+same sha. `main.py` imports only the standard library.
+
+## Next
+
+GitHub repo creation and push, then the test bundle and the
+kit check gate.

@@ -1,0 +1,1364 @@
+{
+  "edition": {
+    "slug": "news-image-20261205",
+    "date": "2026-12-05",
+    "weekday": "Saturday",
+    "title": "Sum up 5 December's world news in one image",
+    "cycle": "The twenty-four hours ending at the 01:00 UTC build on 5 December 2026.",
+    "story_count": 37,
+    "regions": 7,
+    "features": 3,
+    "grid": 10,
+    "briefs": 24,
+    "certainty": {
+      "CONFIRMED": 6,
+      "OFFICIAL": 18,
+      "REPORTED": 12,
+      "CLAIM": 1
+    }
+  },
+  "markets": {
+    "note": "Equities, gold and oil use the last session that had closed when the build ran at 08:00 WIB (01:00 UTC): Friday 4 December, labelled 4 Dec. Crypto uses a snapshot near 01:00 UTC on 5 December.",
+    "tickers": [
+      {
+        "name": "S&P 500",
+        "price": "7,297.07",
+        "change": "-1.47%",
+        "date_label": "4 Dec"
+      },
+      {
+        "name": "Nasdaq",
+        "price": "24,186.78",
+        "change": "-2.37%",
+        "date_label": "4 Dec"
+      },
+      {
+        "name": "Nikkei 225",
+        "price": "59,944.73",
+        "change": "-2.70%",
+        "date_label": "4 Dec"
+      },
+      {
+        "name": "FTSE 100",
+        "price": "10,976.26",
+        "change": "+0.46%",
+        "date_label": "4 Dec"
+      },
+      {
+        "name": "Bitcoin",
+        "price": "$44,059",
+        "change": "-16.9%",
+        "date_label": "~01:00 UTC 5 Dec"
+      },
+      {
+        "name": "Ethereum",
+        "price": "$1,394",
+        "change": "-13.6%",
+        "date_label": "~01:00 UTC 5 Dec"
+      },
+      {
+        "name": "Gold",
+        "price": "$3,817",
+        "change": "+1.22%",
+        "date_label": "4 Dec"
+      },
+      {
+        "name": "WTI crude",
+        "price": "$83.06",
+        "change": "-1.54%",
+        "date_label": "4 Dec"
+      }
+    ]
+  },
+  "numbers": [
+    {
+      "value": "62",
+      "label": "dead in Papua unrest"
+    },
+    {
+      "value": "$44,059",
+      "label": "Bitcoin near 01:00 UTC"
+    },
+    {
+      "value": "-6,000",
+      "label": "US payrolls in November"
+    },
+    {
+      "value": "6%",
+      "label": "India repo rate"
+    },
+    {
+      "value": "66",
+      "label": "cheetahs in India"
+    },
+    {
+      "value": "41",
+      "label": "moves in chess Game 9"
+    }
+  ],
+  "timeline": [
+    {
+      "utc": "04:50",
+      "text": "Papua toll 62"
+    },
+    {
+      "utc": "13:30",
+      "text": "US jobs -6,000"
+    },
+    {
+      "utc": "14:49",
+      "text": "Sarov: 5 dead"
+    },
+    {
+      "utc": "16:35",
+      "text": "FTSE +0.46%"
+    },
+    {
+      "utc": "21:00",
+      "text": "S&P -1.47%"
+    },
+    {
+      "utc": "01:00",
+      "text": "Bitcoin $44,059"
+    }
+  ],
+  "stories": [
+    {
+      "number": 1,
+      "tier": "feature",
+      "headline": "Jet down over the strait, pilot saved by a robot boat",
+      "summary": "An American F-16 went down near the Strait of Hormuz. An uncrewed boat reached the pilot first, then a rescue team brought him in. The president said he was in good shape.",
+      "utc": "23:30",
+      "certainty": "REPORTED",
+      "facts": [
+        "One F-16 lost near the Strait of Hormuz",
+        "Pilot rescued, first by a Saronic Corsair drone boat",
+        "Cause still undetermined; early indications suggest it was shot down",
+        "Second rescue by the same drone boat in the war with Iran"
+      ],
+      "outlets": [
+        "Wall Street Journal",
+        "Reuters",
+        "CNN",
+        "Military Times"
+      ],
+      "urls": [
+        "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05",
+        "https://www.reuters.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-wsj-reports-2026-12-04/",
+        "https://www.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued?cid=external-feeds_iluminar_meta"
+      ],
+      "numbers": {
+        "rescued": 1,
+        "jet": 1
+      },
+      "region": "Middle East",
+      "country": "Iran",
+      "place": "Strait of Hormuz",
+      "pin": {
+        "lon": 56.5,
+        "lat": 26.6
+      },
+      "color": "#991B1B",
+      "scene": "fighter jet over a strait with a small drone boat below and a rescue callout",
+      "desk_notes": "Lead story: most dramatic and visual of the day. Cause is unconfirmed, so REPORTED, not CONFIRMED. The war with Iran began 28 February 2026 per WSJ.",
+      "watch_next": "US Central Command statement on the cause; any Iranian claim of responsibility"
+    },
+    {
+      "number": 2,
+      "tier": "feature",
+      "headline": "Papua toll climbs to 62 as police count the dead",
+      "summary": "Days of unrest in Indonesia's Papua region have left at least 62 dead, police said, with 39 in the highland town of Wamena. Another 69 were hurt and more than 11,100 displaced.",
+      "utc": "04:50",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "At least 62 dead, 69 injured, 11,111 displaced",
+        "39 of the dead in Wamena",
+        "54 civilians, two soldiers and 13 police among the dead and injured",
+        "Unrest began 1 December after anniversary rallies and an attack on a student dormitory in Kendari"
+      ],
+      "outlets": [
+        "Associated Press",
+        "The Guardian",
+        "Reuters",
+        "Jakarta Post network"
+      ],
+      "urls": [
+        "https://www.reflector.com/news/national/death-toll-rises-to-62-in-unrest-in-indonesia-s-papua-region-after-independence-anniversary/article_3812c715-165a-5760-a066-9de044f4e684.html",
+        "https://qncnews.com/2026/12/04/papua-riot-toll-reaches-62-as-thousands-flee-homes-in-indonesia/",
+        "https://en.wikipedia.org/wiki/2026_Papua_riots"
+      ],
+      "numbers": {
+        "dead": 62,
+        "injured": 69,
+        "displaced": 11111,
+        "wamena_dead": 39
+      },
+      "region": "Southeast Asia & Oceania",
+      "country": "Indonesia",
+      "place": "Wamena, Papua",
+      "pin": {
+        "lon": 138.9,
+        "lat": -4.1
+      },
+      "color": "#C2410C",
+      "scene": "highland town with smoke and a toll board: 62 dead, 39 in Wamena",
+      "desk_notes": "Figures are the national police count given at a Jayapura press conference; no independent hospital count yet. The unrest itself began 1 December; only the 4 December toll update is dated to this cycle.",
+      "watch_next": "Independent casualty verification; whether security forces restore services in Wamena"
+    },
+    {
+      "number": 3,
+      "tier": "feature",
+      "headline": "Bitcoin breaks below $50,000 in a day of forced selling",
+      "summary": "Bitcoin fell through $50,000 for the first time since August 2024 and kept sliding, touching the low $40,000s. Warnings about new computing breaking today's encryption set off the rout.",
+      "utc": "01:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Bitcoin about $44,059 near 01:00 UTC on 5 December, down 16.9% on the day",
+        "Low near $42,000 during the session; first time under $50,000 since August 2024",
+        "Liquidations near $1 billion",
+        "Ethereum about $1,394, down 13.6%; fear gauge at record low"
+      ],
+      "outlets": [
+        "Wall Street Journal",
+        "The Block",
+        "CoinDesk",
+        "Reuters",
+        "Finnhub"
+      ],
+      "urls": [
+        "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679",
+        "https://www.coindesk.com/markets/2026/12/04/bitcoin-extends-decline-tests-usd50-000-amid-ai-stock-selloff-quantum-resistant-tokens-rally",
+        "https://coinmarketcap.com/academy/article/crypto-news-today-dec-4-2026"
+      ],
+      "numbers": {
+        "bitcoin": 44059,
+        "bitcoin_change": -16.9,
+        "ethereum": 1394,
+        "liquidations_usd": 1000000000
+      },
+      "region": "North America",
+      "country": "United States",
+      "place": "New York",
+      "pin": {
+        "lon": -74.0,
+        "lat": 40.7
+      },
+      "color": "#1D4ED8",
+      "scene": "plunging price chart with $44,059 callout and a -16.9% arrow",
+      "desk_notes": "Crypto snapshot is Binance via Finnhub at 01:01:39 UTC. The encryption warning came from the NSA via Google and Mozilla announcements the same day.",
+      "watch_next": "Whether $42,000 holds; the Federal Reserve decision on 9 December"
+    },
+    {
+      "number": 4,
+      "tier": "grid",
+      "headline": "Blast at the Sarov weapons centre kills five",
+      "summary": "Five staff dead; no radiation released.",
+      "utc": "14:49",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Five staff killed at the Sarov centre on Thursday evening",
+        "A gunpowder charge self-detonated at a conventional munitions workshop",
+        "Officials say the site held no fissile material and radiation stayed normal",
+        "Sarov is a closed city, home of the Soviet atomic programme since 1946"
+      ],
+      "outlets": [
+        "Associated Press",
+        "Wall Street Journal",
+        "CNN",
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.fireengineering.com/technical-rescue/firefighter-hazmat/five-dead-in-explosion-fire-at-nuclear-arms-research-center-in-russia/",
+        "https://www.wsj.com/world/russia/explosion-at-russian-nuclear-research-facility-kills-five-7898a746",
+        "https://www.cnn.com/2026/12/04/europe/fatalities-research-institute-russian-nuclear-center-intl?cid=external-feeds_iluminar_meta"
+      ],
+      "numbers": {
+        "dead": 5
+      },
+      "region": "Europe",
+      "country": "Russia",
+      "place": "Sarov",
+      "pin": {
+        "lon": 43.3,
+        "lat": 54.9
+      },
+      "color": "#6D28D9",
+      "scene": "fenced research complex with a blast marker and a 5 dead callout",
+      "desk_notes": "Deaths confirmed by four outlets; the cause is the authorities' own account. The blast happened Thursday evening and was reported Friday.",
+      "watch_next": "Rosatom investigation findings; any radiation monitoring data"
+    },
+    {
+      "number": 5,
+      "tier": "grid",
+      "headline": "America's jobs engine stalls: payrolls fall 6,000",
+      "summary": "Payrolls -6,000; jobless rate 4.0%.",
+      "utc": "13:30",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Nonfarm payrolls -6,000 in November against about 90,000 expected",
+        "Unemployment rate 4.0%, down from 4.1%",
+        "September and October revised down by 78,000 combined",
+        "Wages up 3.0% over the year; markets still price a December rate rise"
+      ],
+      "outlets": [
+        "Bureau of Labor Statistics",
+        "Reuters",
+        "Associated Press",
+        "Xinhua"
+      ],
+      "urls": [
+        "https://www.reuters.com/business/view-soft-november-jobs-report-complicates-fed-math-2026-12-04/",
+        "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+        "http://chinaview.cn/20261205/7738c73261a34040a4df6ad31e876692/c.html"
+      ],
+      "numbers": {
+        "payrolls": -6000,
+        "unemployment": 4.0,
+        "revisions": -78000
+      },
+      "region": "North America",
+      "country": "United States",
+      "place": "Washington",
+      "pin": {
+        "lon": -77.0,
+        "lat": 38.9
+      },
+      "color": "#1D4ED8",
+      "scene": "payrolls bar chart swinging below zero with -6,000 and 4.0% callouts",
+      "desk_notes": "BLS release at 08:30 ET. The payrolls fall is the first decline since July per market reporting.",
+      "watch_next": "Federal Reserve decision on 9 December; November consumer prices on 10 December"
+    },
+    {
+      "number": 6,
+      "tier": "grid",
+      "headline": "India's central bank lifts its rate to 6%",
+      "summary": "Repo rate up half a point to 6%.",
+      "utc": "04:30",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Repo rate up 50 basis points to 6%",
+        "Move aimed at taming inflation",
+        "Announced on the morning of 5 December in India"
+      ],
+      "outlets": [
+        "Reserve Bank of India",
+        "Jagran Josh",
+        "SimpleLife News"
+      ],
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1",
+        "https://simplelife.news/regions/jp/en/latest.html"
+      ],
+      "numbers": {
+        "repo_rate": 6.0,
+        "hike_bp": 50
+      },
+      "region": "South Asia",
+      "country": "India",
+      "place": "Mumbai",
+      "pin": {
+        "lon": 72.8,
+        "lat": 19.1
+      },
+      "color": "#15803D",
+      "scene": "central bank building with a rising rate arrow and a 6% callout",
+      "desk_notes": "Policy decision announced by the bank itself; OFFICIAL on record.",
+      "watch_next": "Market reaction in Mumbai on Monday; the bank's inflation outlook"
+    },
+    {
+      "number": 7,
+      "tier": "grid",
+      "headline": "Nvidia sinks 7.8% as its quarterly filing slips",
+      "summary": "Shares -7.8% as the filing slips.",
+      "utc": "21:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Nvidia down 7.8% on Friday",
+        "Reports said the 10-Q quarterly filing would be delayed",
+        "Nasdaq fell 2.37% and the S&P 500 fell 1.47% on the day",
+        "Lawmakers also released the transcript of the chief executive's Tuesday testimony on chip diversion to China"
+      ],
+      "outlets": [
+        "Semafor via Reuters",
+        "Associated Press",
+        "Reuters",
+        "Xinhua"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/us/us-lawmakers-release-transcript-nvidia-ceo-huangs-tuesday-testimony-2026-12-05/",
+        "https://www.wptf.com/2026/12/04/the-closing-bell-sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/",
+        "https://stockmarketwatch.com/digest/2026-12-04"
+      ],
+      "numbers": {
+        "nvidia_change": -7.8,
+        "nasdaq_change": -2.37
+      },
+      "region": "North America",
+      "country": "United States",
+      "place": "Santa Clara",
+      "pin": {
+        "lon": -122.0,
+        "lat": 37.4
+      },
+      "color": "#1D4ED8",
+      "scene": "chip with a falling price line and a -7.8% callout",
+      "desk_notes": "The filing delay was reported by Semafor and carried by Reuters; the share move is a matter of market record. The chief executive is due before the House Intelligence Committee on 10 December.",
+      "watch_next": "Whether the 10-Q lands on time; the 10 December classified hearing"
+    },
+    {
+      "number": 8,
+      "tier": "grid",
+      "headline": "King and tech chiefs set AI safety rules",
+      "summary": "Principles for the gravest AI risks.",
+      "utc": "11:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Principles unveiled by the King with tech industry leaders",
+        "Aimed at the potential existential risks of advanced AI",
+        "Announced on 5 December"
+      ],
+      "outlets": [
+        "SimpleLife News",
+        "Palace announcement"
+      ],
+      "urls": [
+        "https://simplelife.news/regions/jp/en/latest.html"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "country": "United Kingdom",
+      "place": "London",
+      "pin": {
+        "lon": -0.1,
+        "lat": 51.5
+      },
+      "color": "#0E7490",
+      "scene": "crown and circuit motif with a principles scroll callout",
+      "desk_notes": "Single-outlet report of an on-record announcement; OFFICIAL. No policy detail was published in the reporting seen.",
+      "watch_next": "Whether the principles gain signatories beyond the launch group"
+    },
+    {
+      "number": 9,
+      "tier": "grid",
+      "headline": "Vance takes Iran question to Gulf capitals",
+      "summary": "Iran outreach, via the Gulf.",
+      "utc": "18:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Meetings with Qatari and Emirati officials on Iran outreach",
+        "Held on Friday in Washington",
+        "Part of a wider diplomatic push around the war with Iran"
+      ],
+      "outlets": [
+        "SimpleLife News",
+        "Newsmriti"
+      ],
+      "urls": [
+        "https://simplelife.news/regions/jp/en/latest.html",
+        "https://srihayavadhana.com/newsmriti/school-assembly/"
+      ],
+      "numbers": {},
+      "region": "Middle East",
+      "country": "Qatar",
+      "place": "Doha",
+      "pin": {
+        "lon": 51.5,
+        "lat": 25.3
+      },
+      "color": "#92400E",
+      "scene": "meeting table with two flags and an Iran outreach callout",
+      "desk_notes": "Meetings reported by digest outlets; no joint statement was carried in the reporting seen, so REPORTED.",
+      "watch_next": "Any Iranian response; whether a channel opens before the next round of fighting"
+    },
+    {
+      "number": 10,
+      "tier": "grid",
+      "headline": "Immigration agent shoots a man in San Antonio",
+      "summary": "Man wounded in latest shooting.",
+      "utc": "20:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Man shot and wounded by an ICE agent in San Antonio on Friday",
+        "Man taken to hospital",
+        "Latest in a string of shootings during deportation operations"
+      ],
+      "outlets": [
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.reuters.com/world/us/ice-agent-shoots-man-texas-leaving-him-hospitalized-2026-12-05/"
+      ],
+      "numbers": {
+        "wounded": 1
+      },
+      "region": "North America",
+      "country": "United States",
+      "place": "San Antonio",
+      "pin": {
+        "lon": -98.5,
+        "lat": 29.4
+      },
+      "color": "#1D4ED8",
+      "scene": "street scene with a hospital cross and a 1 wounded callout",
+      "desk_notes": "Single wire report; circumstances of the shooting were not detailed, so REPORTED.",
+      "watch_next": "Official account of what led to the shooting; the man's condition"
+    },
+    {
+      "number": 11,
+      "tier": "grid",
+      "headline": "Jamaica stun the champions 1-0",
+      "summary": "Champions fall 1-0; Hayes backs side.",
+      "utc": "17:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "United States lost 1-0 to Jamaica in the CONCACAF W semi-final on Tuesday",
+        "Defeat drops the United States from second to fourth in the live world rankings",
+        "The United States play Mexico in the third-place match on Saturday; Jamaica meet Canada in the final",
+        "World Cup draw set for 11 December; the tournament is in Brazil next summer"
+      ],
+      "outlets": [
+        "Reuters"
+      ],
+      "urls": [
+        "https://www.reuters.com/sports/soccer/hayes-defends-us-after-shock-defeat-jamaica-sparks-world-cup-concerns-2026-12-05/"
+      ],
+      "numbers": {
+        "score": "1-0",
+        "rank_from": 2,
+        "rank_to": 4
+      },
+      "region": "North America",
+      "country": "Jamaica",
+      "place": "Kingston",
+      "pin": {
+        "lon": -76.8,
+        "lat": 18.0
+      },
+      "color": "#4D7C0F",
+      "scene": "stadium scoreboard showing 1-0 with a fourth-place ranking callout",
+      "desk_notes": "The match itself was played Tuesday 1 December; only Friday's reaction and the Saturday fixtures are dated to this cycle, and the DATE CHECK says so. Single wire report, so REPORTED.",
+      "watch_next": "Saturday's third-place match against Mexico and the final; the 11 December draw"
+    },
+    {
+      "number": 12,
+      "tier": "grid",
+      "headline": "Grenade wounds three on Beirut airport road",
+      "summary": "Three soldiers hurt on airport road.",
+      "utc": "08:00",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Three soldiers wounded on Thursday night on Beirut's airport road",
+        "Lebanese Army confirmed the attack in a Friday statement",
+        "Hezbollah called supporters out for a Friday of Rage after noon prayers",
+        "Protests began Tuesday after the cabinet sent an explosives case to the Judicial Council"
+      ],
+      "outlets": [
+        "Al Jazeera",
+        "Lebanese Army",
+        "EuropeSays",
+        "Ground News"
+      ],
+      "urls": [
+        "https://www.europesays.com/3421763/",
+        "https://ground.news/article/shafaq-newsgrenade-gunfire-wound-three-lebanese-soldiers-in-beirut",
+        "https://mananews.ai/2026-12-04/3-soldiers-hurt-hezbollah-calls-friday-rage/"
+      ],
+      "numbers": {
+        "wounded": 3
+      },
+      "region": "Middle East",
+      "country": "Lebanon",
+      "place": "Beirut",
+      "pin": {
+        "lon": 35.5,
+        "lat": 33.9
+      },
+      "color": "#B45309",
+      "scene": "airport road with a patrol marker and a 3 wounded callout",
+      "desk_notes": "The attack happened Thursday night; the army's confirmation and the Friday of Rage call are Friday's news and fall inside the cycle. A soldier had already died on Tuesday after being struck by a vehicle on the same road.",
+      "watch_next": "Whether the Friday of Rage stays peaceful; the investigation into the attack"
+    },
+    {
+      "number": 13,
+      "tier": "grid",
+      "headline": "Tesla driver aid reaches China, hands on wheel",
+      "summary": "Driver aid lands; hands on wheel.",
+      "utc": "12:56",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Rollout began on the evening of 4 December via over-the-air updates",
+        "Package priced at 64,000 yuan, about $9,600",
+        "Only cars with AI4 hardware qualify; about ten models in the first batch",
+        "System is Level 2: drivers must watch the road and keep both hands on the wheel; toll stations are not supported"
+      ],
+      "outlets": [
+        "TechNode",
+        "Teslarati",
+        "EVShift",
+        "Softonic"
+      ],
+      "urls": [
+        "https://technode.com/2026/12/04/tesla-begins-fsd-based-assisted-driving-rollout-in-china/",
+        "https://www.evshift.com/549582/tesla-starts-pushing-its-fsd-based-driver-assistance-to-owners-in-china-pulls-eap-from-its-website/",
+        "https://www.teslarati.com/elon-musk-fsd-hw3-upgrade/"
+      ],
+      "numbers": {
+        "price_yuan": 64000,
+        "price_usd": 9600,
+        "models": 10
+      },
+      "region": "East Asia",
+      "country": "China",
+      "place": "Shanghai",
+      "pin": {
+        "lon": 121.5,
+        "lat": 31.2
+      },
+      "color": "#DC2626",
+      "scene": "electric car with sensor arcs and a Level 2 plus 64,000 yuan callout",
+      "desk_notes": "Full regulatory approval is still pending per the reporting; the rollout is a staged delivery, not a full launch. Musk said at the 3 December shareholder meeting he hoped for wider approval this month.",
+      "watch_next": "Whether full approval follows this month; how Chinese rivals respond"
+    },
+    {
+      "number": 14,
+      "tier": "brief",
+      "headline": "Kim's China trip ends after talks with Xi",
+      "summary": "North Korea's leader wrapped up a state visit to China after meeting its president, closing a trip meant to tighten ties between the two neighbours.",
+      "utc": "10:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Kim Jong Un concluded a state visit to China",
+        "Met President Xi Jinping during the visit"
+      ],
+      "outlets": [
+        "Newsmriti",
+        "SimpleLife News"
+      ],
+      "urls": [
+        "http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/",
+        "https://simplelife.news/regions/jp/en/latest.html"
+      ],
+      "numbers": {},
+      "region": "East Asia",
+      "country": "North Korea",
+      "place": "Beijing",
+      "pin": null,
+      "color": "#334155",
+      "scene": "",
+      "desk_notes": "Visit conclusion reported by digest outlets; no joint communique was carried in the reporting seen.",
+      "watch_next": "Any agreements announced from the visit"
+    },
+    {
+      "number": 15,
+      "tier": "brief",
+      "headline": "UN asks for $2.8bn to feed the Horn of Africa",
+      "summary": "The United Nations appealed for $2.8 billion in aid to fight hunger and the risk of famine across the Horn of Africa.",
+      "utc": "09:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "UN appeal totals $2.8 billion",
+        "Aimed at hunger and famine risk in the Horn of Africa"
+      ],
+      "outlets": [
+        "United Nations",
+        "Newsmriti"
+      ],
+      "urls": [
+        "http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/"
+      ],
+      "numbers": {
+        "appeal_usd": 2800000000
+      },
+      "region": "Africa",
+      "country": "Horn of Africa",
+      "place": "Horn of Africa",
+      "pin": null,
+      "color": "#78716C",
+      "scene": "",
+      "desk_notes": "On-record UN appeal.",
+      "watch_next": "Donor pledges against the appeal"
+    },
+    {
+      "number": 16,
+      "tier": "brief",
+      "headline": "Winter rain floods tents across Gaza's camps",
+      "summary": "Heavy winter rain flooded displacement camps in Gaza, deepening the misery for families already living in tents.",
+      "utc": "07:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Torrential winter rain flooded displacement camps",
+        "Conditions worsened for displaced families"
+      ],
+      "outlets": [
+        "Newsmriti",
+        "Jagran Josh"
+      ],
+      "urls": [
+        "http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/",
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": {},
+      "region": "Middle East",
+      "country": "Palestine",
+      "place": "Gaza",
+      "pin": null,
+      "color": "#57534E",
+      "scene": "",
+      "desk_notes": "Single-wire style reporting via digests; REPORTED.",
+      "watch_next": "Relief deliveries to the flooded camps"
+    },
+    {
+      "number": 17,
+      "tier": "brief",
+      "headline": "El Nino could stretch into 2027",
+      "summary": "The World Meteorological Organization warned that a strong El Nino could run into 2027, raising the risk of extreme heat, floods and droughts.",
+      "utc": "10:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "WMO warns of prolonged El Nino conditions into 2027",
+        "Risks include extreme heat, floods and droughts"
+      ],
+      "outlets": [
+        "World Meteorological Organization",
+        "Newsmriti"
+      ],
+      "urls": [
+        "http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "country": "Switzerland",
+      "place": "Geneva",
+      "pin": null,
+      "color": "#A16207",
+      "scene": "",
+      "desk_notes": "On-record WMO warning.",
+      "watch_next": "The WMO's next seasonal outlook"
+    },
+    {
+      "number": 18,
+      "tier": "brief",
+      "headline": "Macron tells firms: keep hiring the young",
+      "summary": "France's president urged companies not to cut back on hiring young workers as artificial intelligence reshapes the workplace.",
+      "utc": "12:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Macron urged businesses to keep recruiting young people",
+        "Warning linked to the spread of AI in hiring and work"
+      ],
+      "outlets": [
+        "Newsmriti"
+      ],
+      "urls": [
+        "http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "country": "France",
+      "place": "Paris",
+      "pin": null,
+      "color": "#4338CA",
+      "scene": "",
+      "desk_notes": "On-record presidential remarks.",
+      "watch_next": "Whether French firms answer with hiring pledges"
+    },
+    {
+      "number": 19,
+      "tier": "brief",
+      "headline": "Narang takes the Olympic helm without a vote",
+      "summary": "Olympic bronze medallist Gagan Narang became president of the Indian Olympic Association unopposed, starting a four-year term.",
+      "utc": "06:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Gagan Narang elected IOA president uncontested",
+        "Four-year tenure begins now"
+      ],
+      "outlets": [
+        "Jagran Josh",
+        "Indian Olympic Association"
+      ],
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": {
+        "term_years": 4
+      },
+      "region": "South Asia",
+      "country": "India",
+      "place": "New Delhi",
+      "pin": null,
+      "color": "#15803D",
+      "scene": "",
+      "desk_notes": "Uncontested election; OFFICIAL.",
+      "watch_next": "Narang's first decisions for Indian Olympic sport"
+    },
+    {
+      "number": 20,
+      "tier": "brief",
+      "headline": "Four cheetah cubs born at Kuno; India's count hits 66",
+      "summary": "A cheetah brought from Botswana gave birth to four cubs at Kuno National Park, taking India's total cheetah count to 66.",
+      "utc": "05:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Four cubs born at Kuno National Park",
+        "Mother cheetah came from Botswana",
+        "India's total cheetah count now 66"
+      ],
+      "outlets": [
+        "Jagran Josh"
+      ],
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": {
+        "cubs": 4,
+        "total": 66
+      },
+      "region": "South Asia",
+      "country": "India",
+      "place": "Kuno",
+      "pin": null,
+      "color": "#15803D",
+      "scene": "",
+      "desk_notes": "Park announcement via the digest; OFFICIAL.",
+      "watch_next": "Survival of the cubs through their first weeks"
+    },
+    {
+      "number": 21,
+      "tier": "brief",
+      "headline": "Upper house clears the women's quota bill",
+      "summary": "India's upper house approved bills bringing in a 33% reservation for women and redrawing parliamentary constituencies.",
+      "utc": "14:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Rajya Sabha approved the women's reservation and delimitation bills",
+        "Women's reservation set at 33%",
+        "Constituencies to be redrawn"
+      ],
+      "outlets": [
+        "Newsmriti",
+        "Jagran Josh"
+      ],
+      "urls": [
+        "http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/",
+        "https://srihayavadhana.com/newsmriti/school-assembly/"
+      ],
+      "numbers": {
+        "quota_pct": 33
+      },
+      "region": "South Asia",
+      "country": "India",
+      "place": "New Delhi",
+      "pin": null,
+      "color": "#15803D",
+      "scene": "",
+      "desk_notes": "Parliamentary vote on record; OFFICIAL. The December 4 edition also covered this bill's passage, so this entry records the upper-house approval as the cycle's step.",
+      "watch_next": "Implementation timetable for the reservation"
+    },
+    {
+      "number": 22,
+      "tier": "brief",
+      "headline": "Amarinder walks back into Congress",
+      "summary": "Captain Amarinder Singh rejoined Congress, promising a hard fight in the coming Punjab polls.",
+      "utc": "09:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Amarinder Singh returned to Congress",
+        "Promised a strong campaign in Punjab polls"
+      ],
+      "outlets": [
+        "Newsmriti"
+      ],
+      "urls": [
+        "https://srihayavadhana.com/newsmriti/school-assembly/"
+      ],
+      "numbers": {},
+      "region": "South Asia",
+      "country": "India",
+      "place": "Punjab",
+      "pin": null,
+      "color": "#15803D",
+      "scene": "",
+      "desk_notes": "Single digest report; REPORTED.",
+      "watch_next": "His role in the Punjab campaign"
+    },
+    {
+      "number": 23,
+      "tier": "brief",
+      "headline": "Bolton gets six months over classified papers",
+      "summary": "Former national security adviser John Bolton was sentenced to six months in prison for mishandling classified information.",
+      "utc": "16:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "John Bolton sentenced to six months in prison",
+        "Conviction for mishandling classified information"
+      ],
+      "outlets": [
+        "SimpleLife News",
+        "Newsmriti"
+      ],
+      "urls": [
+        "https://simplelife.news/regions/jp/en/latest.html",
+        "https://srihayavadhana.com/newsmriti/school-assembly/"
+      ],
+      "numbers": {
+        "months": 6
+      },
+      "region": "North America",
+      "country": "United States",
+      "place": "Washington",
+      "pin": null,
+      "color": "#1D4ED8",
+      "scene": "",
+      "desk_notes": "Court sentence on record; OFFICIAL.",
+      "watch_next": "Whether Bolton appeals the sentence"
+    },
+    {
+      "number": 24,
+      "tier": "brief",
+      "headline": "Google, Mozilla drop a crypto standard",
+      "summary": "Google and Mozilla said they will drop a widely used encryption standard after an enigmatic warning from the US National Security Agency that AI advances threaten it.",
+      "utc": "17:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Google and Mozilla moving away from the P-256 elliptic curve standard",
+        "Chrome will show a full-page warning for P-256 certificates after 15 March",
+        "NSA warned that AI-driven discoveries pose a threat to current encryption"
+      ],
+      "outlets": [
+        "Reuters",
+        "Google",
+        "Mozilla"
+      ],
+      "urls": [
+        "https://www.reuters.com/technology/google-mozilla-move-ditch-widely-used-cryptographic-standard-after-nsa-warning-2026-12-05/"
+      ],
+      "numbers": {},
+      "region": "North America",
+      "country": "United States",
+      "place": "Mountain View",
+      "pin": null,
+      "color": "#1D4ED8",
+      "scene": "",
+      "desk_notes": "Company announcements on record; OFFICIAL. This is the warning that set off the crypto rout in story 3.",
+      "watch_next": "Which standard replaces P-256; the 15 March Chrome deadline"
+    },
+    {
+      "number": 25,
+      "tier": "brief",
+      "headline": "Trump defends the chip chief after his grilling",
+      "summary": "The president defended Nvidia chief Jensen Huang a day after lawmakers pressed him in Congress over chip diversions to China.",
+      "utc": "19:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Trump defended Jensen Huang after his congressional testimony",
+        "Huang was grilled on Tuesday over Nvidia's China links"
+      ],
+      "outlets": [
+        "Newsmriti"
+      ],
+      "urls": [
+        "https://srihayavadhana.com/newsmriti/school-assembly/"
+      ],
+      "numbers": {},
+      "region": "North America",
+      "country": "United States",
+      "place": "Washington",
+      "pin": null,
+      "color": "#1D4ED8",
+      "scene": "",
+      "desk_notes": "Single digest report; REPORTED. Huang's testimony transcript was released Friday and he faces a classified hearing on 10 December.",
+      "watch_next": "The 10 December classified hearing"
+    },
+    {
+      "number": 26,
+      "tier": "brief",
+      "headline": "Top court lets the Fort Hood execution go ahead",
+      "summary": "The US Supreme Court declined to stop the execution of the Fort Hood attacker.",
+      "utc": "18:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Supreme Court will not stop the execution",
+        "Case concerns the Fort Hood attacker"
+      ],
+      "outlets": [
+        "Newsmriti"
+      ],
+      "urls": [
+        "https://srihayavadhana.com/newsmriti/school-assembly/"
+      ],
+      "numbers": {},
+      "region": "North America",
+      "country": "United States",
+      "place": "Fort Hood",
+      "pin": null,
+      "color": "#1D4ED8",
+      "scene": "",
+      "desk_notes": "Court decision on record; OFFICIAL.",
+      "watch_next": "The execution itself"
+    },
+    {
+      "number": 27,
+      "tier": "brief",
+      "headline": "Brand challenges his conviction and sentence",
+      "summary": "Russell Brand appealed against his rape and sexual assault conviction and the sentence that came with it.",
+      "utc": "11:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Russell Brand appeals his conviction and sentence",
+        "Conviction covers rape and sexual assault"
+      ],
+      "outlets": [
+        "SimpleLife News"
+      ],
+      "urls": [
+        "https://simplelife.news/regions/jp/en/latest.html"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "country": "United Kingdom",
+      "place": "London",
+      "pin": null,
+      "color": "#0E7490",
+      "scene": "",
+      "desk_notes": "Single digest report; REPORTED.",
+      "watch_next": "The appeal court's timetable"
+    },
+    {
+      "number": 28,
+      "tier": "brief",
+      "headline": "Damascus refuses Assad-era debts to Moscow and Tehran",
+      "summary": "Syria's finance minister said Damascus will not pay old debts taken on under former president Assad to Russia and Iran.",
+      "utc": "09:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Syria will not pay Assad-era debts to Russia and Iran",
+        "Statement from the finance minister"
+      ],
+      "outlets": [
+        "Jagran Josh"
+      ],
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": {},
+      "region": "Middle East",
+      "country": "Syria",
+      "place": "Damascus",
+      "pin": null,
+      "color": "#7C2D12",
+      "scene": "",
+      "desk_notes": "Ministerial statement on record; OFFICIAL.",
+      "watch_next": "How Moscow and Tehran respond"
+    },
+    {
+      "number": 29,
+      "tier": "brief",
+      "headline": "China jails an American researcher before a summit",
+      "summary": "China sent an American researcher, Min Zin, to jail just before a summit of world political leaders.",
+      "utc": "08:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "American researcher Min Zin jailed in China",
+        "Jailing came just before a leaders' summit"
+      ],
+      "outlets": [
+        "Jagran Josh"
+      ],
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": {},
+      "region": "East Asia",
+      "country": "China",
+      "place": "Beijing",
+      "pin": null,
+      "color": "#DC2626",
+      "scene": "",
+      "desk_notes": "Single digest report with no charge or sentence detail; REPORTED.",
+      "watch_next": "The charge, the sentence, and any US response"
+    },
+    {
+      "number": 30,
+      "tier": "brief",
+      "headline": "Wong appeals against his ten-year sentence",
+      "summary": "Hong Kong democracy activist Joshua Wong filed an appeal against his ten-year sentence.",
+      "utc": "07:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Joshua Wong appeals a ten-year sentence",
+        "Case is closely watched in Hong Kong"
+      ],
+      "outlets": [
+        "Jagran Josh"
+      ],
+      "urls": [
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": {
+        "years": 10
+      },
+      "region": "East Asia",
+      "country": "Hong Kong",
+      "place": "Hong Kong",
+      "pin": null,
+      "color": "#BE123C",
+      "scene": "",
+      "desk_notes": "Single digest report; REPORTED.",
+      "watch_next": "The appeal hearing date"
+    },
+    {
+      "number": 31,
+      "tier": "brief",
+      "headline": "Pope removes two Eastern patriarchs",
+      "summary": "Pope Leo XIV approved the removal of two Eastern Rite patriarchs.",
+      "utc": "10:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Pope Leo XIV approved the removal of two Eastern Rite patriarchs"
+      ],
+      "outlets": [
+        "Crypto Economics News"
+      ],
+      "urls": [
+        "https://news.cryptoeconomics.tech/geopolitics-05-12-2026-0148/"
+      ],
+      "numbers": {
+        "patriarchs": 2
+      },
+      "region": "Europe",
+      "country": "Vatican",
+      "place": "Vatican City",
+      "pin": null,
+      "color": "#CA8A04",
+      "scene": "",
+      "desk_notes": "Papal decision on record via the day's digest; OFFICIAL. No names or reasons were carried in the reporting seen.",
+      "watch_next": "The names and the reasons behind the removals"
+    },
+    {
+      "number": 32,
+      "tier": "brief",
+      "headline": "Abiy moves closer to Ethiopia's presidency",
+      "summary": "Abiy Ahmed is on the verge of becoming Ethiopia's president after constitutional changes.",
+      "utc": "12:00",
+      "certainty": "REPORTED",
+      "facts": [
+        "Constitutional changes pave the way for Abiy Ahmed to become president"
+      ],
+      "outlets": [
+        "Crypto Economics News"
+      ],
+      "urls": [
+        "https://news.cryptoeconomics.tech/geopolitics-05-12-2026-0148/"
+      ],
+      "numbers": {},
+      "region": "Africa",
+      "country": "Ethiopia",
+      "place": "Addis Ababa",
+      "pin": null,
+      "color": "#0F766E",
+      "scene": "",
+      "desk_notes": "Single digest report; the change is not yet final, so REPORTED.",
+      "watch_next": "The formal vote or proclamation"
+    },
+    {
+      "number": 33,
+      "tier": "brief",
+      "headline": "Trump pardons Billie Holiday, decades on",
+      "summary": "Donald Trump granted a posthumous pardon to jazz singer Billie Holiday.",
+      "utc": "20:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Posthumous pardon granted to Billie Holiday",
+        "Holiday was a jazz singer"
+      ],
+      "outlets": [
+        "Crypto Economics News"
+      ],
+      "urls": [
+        "https://news.cryptoeconomics.tech/geopolitics-05-12-2026-0148/"
+      ],
+      "numbers": {},
+      "region": "North America",
+      "country": "United States",
+      "place": "Washington",
+      "pin": null,
+      "color": "#1D4ED8",
+      "scene": "",
+      "desk_notes": "Presidential pardon on record; OFFICIAL.",
+      "watch_next": "Reaction from Holiday's family and estate"
+    },
+    {
+      "number": 34,
+      "tier": "brief",
+      "headline": "Moscow leans on a 'fake call' to freeze Europe out",
+      "summary": "Russia is using a disputed phone-call claim to argue Europe out of the peace talks on Ukraine.",
+      "utc": "13:00",
+      "certainty": "CLAIM",
+      "facts": [
+        "Russia cites a fake phone call theory to exclude Europe from peace talks",
+        "The call's authenticity is disputed"
+      ],
+      "outlets": [
+        "Crypto Economics News"
+      ],
+      "urls": [
+        "https://news.cryptoeconomics.tech/geopolitics-05-12-2026-0148/"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "country": "Russia",
+      "place": "Moscow",
+      "pin": null,
+      "color": "#6D28D9",
+      "scene": "",
+      "desk_notes": "One side's claim with the underlying call disputed; CLAIM is the only honest label.",
+      "watch_next": "Whether Europe is seated at the next round of talks"
+    },
+    {
+      "number": 35,
+      "tier": "brief",
+      "headline": "Moscow wants its detained journalist freed",
+      "summary": "Moscow demanded the immediate release of a Russian journalist detained by US immigration officers.",
+      "utc": "15:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "Russia demands the immediate release of a Russian journalist",
+        "Journalist is detained by US ICE"
+      ],
+      "outlets": [
+        "Crypto Economics News"
+      ],
+      "urls": [
+        "https://news.cryptoeconomics.tech/geopolitics-05-12-2026-0148/"
+      ],
+      "numbers": {},
+      "region": "Europe",
+      "country": "Russia",
+      "place": "Moscow",
+      "pin": null,
+      "color": "#6D28D9",
+      "scene": "",
+      "desk_notes": "Official Russian demand on record; OFFICIAL.",
+      "watch_next": "The US response and any hearing"
+    },
+    {
+      "number": 36,
+      "tier": "brief",
+      "headline": "Gukesh holds Game 9; Sindarov stays two clear",
+      "summary": "India's D Gukesh drew Game 9 of the World Chess Championship in 41 moves against Javokhir Sindarov, who keeps a two-point lead.",
+      "utc": "19:07",
+      "certainty": "CONFIRMED",
+      "facts": [
+        "Game 9 ended in a 41-move draw",
+        "Sindarov holds a two-point lead",
+        "Championship is the 2026 World Chess Championship"
+      ],
+      "outlets": [
+        "The Hindu",
+        "Jagran Josh",
+        "Newsmriti"
+      ],
+      "urls": [
+        "https://srihayavadhana.com/newsmriti/headlines/december-2026/",
+        "https://www.jagranjosh.com/articles/school-assembly-news-top-headlines-december-5-2026-rbi-hikes-repo-rate-to-6-botswana-cheetah-welcomes-4-cubs-at-kuno-and-other-news-1800020157-1"
+      ],
+      "numbers": {
+        "moves": 41,
+        "lead": 2
+      },
+      "region": "South Asia",
+      "country": "India",
+      "place": "Chennai*",
+      "pin": null,
+      "color": "#15803D",
+      "scene": "",
+      "desk_notes": "Game result is a matter of record across outlets; CONFIRMED. The venue is not stated in the reporting seen, so the place is marked with an asterisk as the champion's home city, not the venue; see the gazetteer.",
+      "watch_next": "Game 10 and whether Gukesh can cut the lead"
+    },
+    {
+      "number": 37,
+      "tier": "brief",
+      "headline": "Asian bank backs Bangladesh schools with $350m",
+      "summary": "The Asian Development Bank approved a $350 million package to improve the quality and inclusiveness of education in Bangladesh.",
+      "utc": "08:00",
+      "certainty": "OFFICIAL",
+      "facts": [
+        "ADB approved $350 million for education in Bangladesh",
+        "Package aims at quality and inclusiveness"
+      ],
+      "outlets": [
+        "Asian Development Bank",
+        "Newsmriti"
+      ],
+      "urls": [
+        "http://studmentor.in/news-headlines-for-school-assembly-05-december-2026/"
+      ],
+      "numbers": {
+        "amount_usd": 350000000
+      },
+      "region": "South Asia",
+      "country": "Bangladesh",
+      "place": "Dhaka",
+      "pin": null,
+      "color": "#166534",
+      "scene": "",
+      "desk_notes": "Bank approval on record; OFFICIAL.",
+      "watch_next": "Disbursement and the first schools reached"
+    }
+  ],
+  "date_check": {
+    "statement": "Every story on this page was first reported inside the twenty-four hours ending at the 01:00 UTC build on 5 December 2026.",
+    "excluded": [
+      {
+        "item": "2 Dec strikes that killed 25 in Ukraine, German embassy hit",
+        "reason": "2 December, outside this cycle."
+      },
+      {
+        "item": "Jamaica semi-final itself, Tue 1 Dec",
+        "reason": "Only Friday's reaction counts."
+      },
+      {
+        "item": "1 Dec Papua anniversary rallies",
+        "reason": "Only the 4 Dec toll update counts."
+      }
+    ]
+  },
+  "regions": [
+    {
+      "name": "North America",
+      "count": 10,
+      "color": "#1D4ED8"
+    },
+    {
+      "name": "Middle East",
+      "count": 5,
+      "color": "#991B1B"
+    },
+    {
+      "name": "Europe",
+      "count": 8,
+      "color": "#6D28D9"
+    },
+    {
+      "name": "South Asia",
+      "count": 7,
+      "color": "#15803D"
+    },
+    {
+      "name": "East Asia",
+      "count": 4,
+      "color": "#DC2626"
+    },
+    {
+      "name": "Southeast Asia & Oceania",
+      "count": 1,
+      "color": "#C2410C"
+    },
+    {
+      "name": "Africa",
+      "count": 2,
+      "color": "#0F766E"
+    }
+  ]
+}
