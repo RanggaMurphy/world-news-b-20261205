@@ -37,6 +37,7 @@ def main():
     os.makedirs(dest_dir, exist_ok=True)
     dest = os.path.join(dest_dir, "entry.png")
     shutil.copyfile(source, dest)
+    os.chmod(dest, 0o644)
     with open(source, "rb") as fh:
         want = hashlib.sha256(fh.read()).hexdigest()
     with open(dest, "rb") as fh:

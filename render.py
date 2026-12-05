@@ -783,12 +783,14 @@ def paint_grid(draw, data):
         certainty_chip(draw, x + col_w - 60, y + 4, s["certainty"],
                        small=True)
         num_f = font(SERIF, 14)
-        draw.text((x, y + 44), "%d" % s["number"], font=num_f, fill=RED)
+        num_txt = "%d" % s["number"]
+        draw.text((x, y + 44), num_txt, font=num_f, fill=RED)
         head_f = font(SANS_BOLD, 11)
-        lines = wrap(draw, s["headline"], head_f, col_w - 22)
+        head_x = x + int(draw.textlength(num_txt, font=num_f)) + 8
+        lines = wrap(draw, s["headline"], head_f, x + col_w - head_x - 2)
         hy = y + 44
         for ln in lines[:2]:
-            draw.text((x + 20, hy), ln, font=head_f, fill=INK)
+            draw.text((head_x, hy), ln, font=head_f, fill=INK)
             hy += 13
         sum_f = font(SANS, 10)
         draw.text((x, y + 72), fit_line(draw, s["summary"], sum_f, col_w),
@@ -877,7 +879,10 @@ def audit(data):
                          % (s["number"], len(slines)))
     grid = [s for s in data["stories"] if s["tier"] == "grid"]
     for s in grid:
-        lines = wrap(draw, s["headline"], font(SANS_BOLD, 11), 192 - 22)
+        num_w = draw.textlength("%d" % s["number"],
+                                font=font(SERIF, 14))
+        head_w = 192 - int(num_w) - 8 - 2
+        lines = wrap(draw, s["headline"], font(SANS_BOLD, 11), head_w)
         if len(lines) > 2:
             notes.append("grid %d headline wraps to %d lines"
                          % (s["number"], len(lines)))

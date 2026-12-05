@@ -627,8 +627,7 @@
   ],
   "date_check": {"statement": "Every story on this page was first reported inside the twenty-four hours ending at the 01:00 UTC build on 5 December 2026.",
     "excluded": [{"item": "2 Dec strikes that killed 25 in Ukraine, German embassy hit", "reason": "2 December, outside this cycle."},
-      {"item": "Jamaica semi-final itself, Tue 1 Dec", "reason": "Only Friday's reaction counts."},
-      {"item": "1 Dec Papua anniversary rallies", "reason": "Only the 4 Dec toll update counts."}]},
+      {"item": "Jamaica semi-final (Tue 1 Dec) and 1 Dec Papua anniversary rallies", "reason": "only Friday's reaction and the 4 Dec toll update count."}]},
   "regions": [
     {"name": "North America", "count": 10, "color": "#1D4ED8"},
     {"name": "Middle East", "count": 5, "color": "#991B1B"},

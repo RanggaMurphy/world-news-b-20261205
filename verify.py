@@ -80,7 +80,7 @@ def main():
           % len(data["numbers"]))
     check(len(data["timeline"]) == 6, "timeline has %d stamps"
           % len(data["timeline"]))
-    check(len(data["date_check"]["excluded"]) == 3,
+    check(len(data["date_check"]["excluded"]) == 2,
           "date check names %d exclusions"
           % len(data["date_check"]["excluded"]))
 
